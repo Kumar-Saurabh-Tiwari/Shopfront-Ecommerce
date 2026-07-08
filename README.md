@@ -1,4 +1,4 @@
-# Shopfront
+# Shopfront (Ecommerce-App)
 
 A small ecommerce front end built on top of the [Fake Store API](https://fakestoreapi.com). Product listing, product detail with color/size variants, cart drawer, all persisted to localStorage.
 
