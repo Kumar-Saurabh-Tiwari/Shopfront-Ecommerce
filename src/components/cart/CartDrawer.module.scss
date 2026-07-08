@@ -1,0 +1,31 @@
+@use '../../styles/variables' as *;
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.summary {
+  margin-top: $space-lg;
+  padding-top: $space-lg;
+  border-top: 1px solid $color-border;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: $font-size-sm;
+  color: $color-text-muted;
+  margin-bottom: $space-sm;
+}
+
+.total {
+  font-size: $font-size-md;
+  font-weight: 700;
+  color: $color-text;
+}
+
+.checkoutButton {
+  width: 100%;
+  margin-top: $space-md;
+}

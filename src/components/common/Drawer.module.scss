@@ -1,0 +1,71 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+@use '../../styles/breakpoints' as *;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity $transition-base;
+  z-index: 30;
+}
+
+.overlayVisible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: 420px;
+  max-width: 100%;
+  background: $color-bg;
+  box-shadow: $shadow-md;
+  transform: translateX(100%);
+  transition: transform $transition-base;
+  z-index: 31;
+  display: flex;
+  flex-direction: column;
+
+  @media (max-width: $breakpoint-mobile) {
+    width: 100%;
+  }
+}
+
+.drawerOpen {
+  transform: translateX(0);
+}
+
+.header {
+  @include flex-between;
+  padding: $space-md $space-lg;
+  border-bottom: 1px solid $color-border;
+}
+
+.title {
+  font-size: $font-size-md;
+  margin: 0;
+}
+
+.closeButton {
+  @include button-reset;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: $color-text-muted;
+  padding: $space-xs;
+
+  &:hover {
+    color: $color-text;
+  }
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+  padding: $space-lg;
+}

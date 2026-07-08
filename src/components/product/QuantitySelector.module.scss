@@ -1,0 +1,33 @@
+@use '../../styles/variables' as *;
+
+.wrapper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid $color-border;
+  border-radius: $radius-sm;
+}
+
+.stepButton {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: transparent;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background $transition-base;
+
+  &:hover:not(:disabled) {
+    background: $color-bg-alt;
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.4;
+  }
+}
+
+.value {
+  min-width: 32px;
+  text-align: center;
+  font-weight: 600;
+}

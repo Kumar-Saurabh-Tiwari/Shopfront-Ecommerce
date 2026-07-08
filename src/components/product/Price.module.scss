@@ -1,0 +1,22 @@
+@use '../../styles/variables' as *;
+
+.priceRow {
+  display: flex;
+  align-items: baseline;
+  gap: $space-sm;
+}
+
+.current {
+  font-weight: 600;
+}
+
+.original {
+  color: $color-text-muted;
+  text-decoration: line-through;
+  font-size: $font-size-sm;
+}
+
+.sale {
+  color: $color-accent;
+  font-weight: 700;
+}

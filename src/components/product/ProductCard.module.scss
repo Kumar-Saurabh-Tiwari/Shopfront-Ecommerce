@@ -1,0 +1,76 @@
+@use '../../styles/variables' as *;
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xs;
+}
+
+.imageLink {
+  position: relative;
+  display: block;
+  background: $color-bg-alt;
+  border-radius: $radius-md;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  margin-bottom: $space-sm;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: $space-lg;
+  transition: transform $transition-base;
+
+  .imageLink:hover & {
+    transform: scale(1.04);
+  }
+}
+
+.saleTag {
+  position: absolute;
+  top: $space-sm;
+  left: $space-sm;
+}
+
+.title {
+  font-size: $font-size-base;
+  font-weight: 500;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.quickAdd {
+  margin-top: $space-sm;
+  padding: 10px;
+  border-radius: $radius-sm;
+  border: 1px solid $color-border;
+  background: $color-bg;
+  font-size: $font-size-sm;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background $transition-base, color $transition-base;
+
+  &:hover:not(:disabled) {
+    background: $color-primary;
+    color: white;
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+}
+
+.error {
+  color: $color-danger;
+  font-size: $font-size-sm;
+  margin: 0;
+}

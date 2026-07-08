@@ -1,0 +1,78 @@
+@use '../../styles/variables' as *;
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: $space-lg;
+}
+
+.label {
+  display: block;
+  font-size: $font-size-sm;
+  font-weight: 600;
+  color: $color-text-muted;
+  margin-bottom: $space-sm;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.optionRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-sm;
+}
+
+.colorSwatch {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid $color-border;
+  cursor: pointer;
+  transition: border-color $transition-base, transform $transition-base;
+
+  &:hover {
+    transform: scale(1.08);
+  }
+}
+
+.colorSwatchActive {
+  border-color: $color-primary;
+  box-shadow: 0 0 0 2px white, 0 0 0 3px $color-primary;
+}
+
+.sizeButton {
+  min-width: 56px;
+  padding: 10px 14px;
+  border-radius: $radius-sm;
+  border: 1px solid $color-border;
+  background: $color-bg;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  transition: border-color $transition-base, background $transition-base;
+
+  &:hover:not(:disabled) {
+    border-color: $color-primary;
+  }
+}
+
+.sizeButtonActive {
+  border-color: $color-primary;
+  background: $color-primary;
+  color: white;
+}
+
+.sizeButtonDisabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+  text-decoration: line-through;
+}
+
+.stockNote {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  text-decoration: none;
+}

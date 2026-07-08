@@ -1,0 +1,48 @@
+@use '../../styles/variables' as *;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $space-sm;
+  padding: 12px 20px;
+  border-radius: $radius-sm;
+  font-size: $font-size-base;
+  font-weight: 600;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background $transition-base, border-color $transition-base, opacity $transition-base;
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+}
+
+.primary {
+  background: $color-primary;
+  color: white;
+
+  &:hover:not(:disabled) {
+    background: $color-primary-hover;
+  }
+}
+
+.secondary {
+  background: $color-bg-alt;
+  color: $color-text;
+
+  &:hover:not(:disabled) {
+    background: #e9e9eb;
+  }
+}
+
+.outline {
+  background: transparent;
+  border-color: $color-border;
+  color: $color-text;
+
+  &:hover:not(:disabled) {
+    border-color: $color-primary;
+  }
+}

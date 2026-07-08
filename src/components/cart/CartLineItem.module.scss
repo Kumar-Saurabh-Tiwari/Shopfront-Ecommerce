@@ -1,0 +1,65 @@
+@use '../../styles/variables' as *;
+
+.lineItem {
+  display: flex;
+  gap: $space-md;
+  padding: $space-md 0;
+  border-bottom: 1px solid $color-border;
+
+  &:first-child {
+    padding-top: 0;
+  }
+}
+
+.thumbnail {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  background: $color-bg-alt;
+  border-radius: $radius-sm;
+  padding: $space-xs;
+  flex-shrink: 0;
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: $font-size-sm;
+  font-weight: 600;
+  margin: 0 0 4px;
+}
+
+.variant {
+  font-size: $font-size-sm;
+  color: $color-text-muted;
+  text-transform: capitalize;
+  margin: 0 0 4px;
+}
+
+.price {
+  font-size: $font-size-sm;
+  font-weight: 600;
+  margin: 0 0 $space-sm;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.removeButton {
+  border: none;
+  background: none;
+  color: $color-text-muted;
+  font-size: $font-size-sm;
+  cursor: pointer;
+  text-decoration: underline;
+
+  &:hover {
+    color: $color-danger;
+  }
+}

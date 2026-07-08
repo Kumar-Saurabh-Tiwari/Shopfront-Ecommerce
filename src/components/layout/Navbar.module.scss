@@ -1,0 +1,51 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.navbar {
+  border-bottom: 1px solid $color-border;
+  background: $color-bg;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.inner {
+  @include flex-between;
+  height: 64px;
+}
+
+.logo {
+  font-size: $font-size-md;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.cartButton {
+  @include button-reset;
+  position: relative;
+  color: $color-text;
+  padding: $space-sm;
+  display: flex;
+  align-items: center;
+  border-radius: $radius-sm;
+  transition: background $transition-base;
+
+  &:hover {
+    background: $color-bg-alt;
+  }
+}
+
+.badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: $color-accent;
+  color: white;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: 1;
+  padding: 3px 5px;
+  border-radius: 999px;
+  min-width: 16px;
+  text-align: center;
+}

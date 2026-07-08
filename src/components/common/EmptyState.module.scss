@@ -1,0 +1,16 @@
+@use '../../styles/variables' as *;
+
+.emptyState {
+  text-align: center;
+  padding: $space-2xl $space-md;
+}
+
+.title {
+  font-size: $font-size-lg;
+  margin: 0 0 $space-sm;
+}
+
+.description {
+  color: $color-text-muted;
+  margin: 0 0 $space-lg;
+}
